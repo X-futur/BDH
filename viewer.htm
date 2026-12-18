@@ -1,0 +1,18 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>北大湖 · 冬日漫游</title>
+<style>
+*{box-sizing:border-box}body{margin:0;overflow:hidden;color:#142d3a;background:#d8e3ee;font:14px system-ui,sans-serif;user-select:none}canvas{display:block;touch-action:none;cursor:grab}canvas:active{cursor:grabbing}header,nav,footer,#places{position:fixed;display:flex;align-items:center;background:#fffffff2;box-shadow:0 3px 22px #12324422;border-radius:7px;padding:5px}
+header{left:22px;top:22px;height:53px;padding:0 17px;gap:12px}b{font-size:19px}header svg{color:#007295}#title{border-left:1px solid #c8d2d9;padding-left:12px;font-weight:600}
+nav{right:22px;top:22px;gap:2px}button,select{font:inherit;color:inherit;cursor:pointer;border:0;border-radius:4px;background:none;height:43px;padding:0 13px;display:flex;align-items:center;justify-content:center;gap:7px;white-space:nowrap}button:hover,select:hover{background:#e6eff2}button.on{color:white;background:#006c78}
+svg{width:19px;height:19px;stroke-width:1.8}header svg{width:26px;height:26px}footer{bottom:26px;left:50%;transform:translateX(-50%);max-width:95%;gap:4px}#places{bottom:24px;left:22px}select{font-weight:600;max-width:196px}input{width:min(24vw,340px);accent-color:#007a85}#alt{min-width:78px;text-align:center;font-variant-numeric:tabular-nums}#wait{position:fixed;inset:0;display:grid;place-content:center;text-align:center;gap:10px;background:#eaf0f3}#stick{display:none;position:fixed;bottom:96px;left:24px;background:#0c2f4540;border:1px solid white;width:100px;height:100px;border-radius:50%;touch-action:none;place-items:center}#tip{width:40px;height:40px;border-radius:50%;background:white}#wait b{font-size:24px}
+[hidden]{display:none!important}
+@media(max-width:900px){header{top:12px;left:12px;height:44px;padding:0 12px}header b{font-size:17px}nav{top:66px;left:12px;right:auto;padding:3px}button{padding:0 9px;height:39px;gap:4px}#places{left:12px;bottom:78px;max-width:90%}footer{bottom:14px}#alt{min-width:66px}input{width:28vw}body[data-mode=walk] #stick{display:grid;bottom:150px}}
+@media(pointer:coarse){body[data-mode=walk] #stick{display:grid}}
+@media(max-width:380px){nav button{padding:0 7px;font-size:12px}}
+</style><body>
+<header>ICON_MountainSnow<b>北大湖</b><span id="title">双峰全景</span></header>
+<nav><button id="air">ICON_Orbit全景</button><button id="walk">ICON_Footprints步行</button><button id="lift">ICON_CableCar乘索</button><button id="ski">ICON_Route滑行</button><button id="full" title="切换全屏" aria-label="全屏">ICON_Fullscreen</button></nav>
+<div id="places" hidden><select id="route" aria-label="地点与路线"></select></div>
+<footer hidden><button id="play" title="播放或暂停">ICON_Pause</button><input type="range" min="0" max="10000" value="0" aria-label="进度"><span id="alt"></span><button id="rate" title="切换倍速">1×</button><button id="again" title="重新出发">ICON_RotateCcw</button></footer>
+<div id="stick"><div id="tip"></div></div><template id="paused">ICON_Play</template><template id="playing">ICON_Pause</template>
+<div id="wait"><b>北大湖</b><span>正在载入冬季山地</span></div>

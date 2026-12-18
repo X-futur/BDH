@@ -1,0 +1,116 @@
+{
+  "date": "2026-12-17",
+  "source": "FIS Alpine Skiing > Homologations > Beidahu Ski Area, CHN > valid",
+  "url": "https://www.fis-ski.com/DB/alpine-skiing/homologations.html?place=Beidahu+Ski+Area&disciplinecode=&nationcode=CHN&gendercode=&homid=1361&homologationtype=DET&groupname=alpine-skiing&homologationlevel=&homologationcategory=&valid=1",
+  "tableUrl": "https://www.fis-ski.com/DB/fis_homologation/ajax/homologationfunctions/load_homologation.html?place=Beidahu+Ski+Area&disciplinecode=&nationcode=CHN&gendercode=&homid=1361&homologationtype=DET&groupname=alpine-skiing&homologationlevel=&homologationcategory=&valid=1",
+  "readStatus": "table",
+  "fields": [
+    "Homologation#",
+    "Slope",
+    "Discipline",
+    "Gender",
+    "Start (m)",
+    "Finish (m)",
+    "Valid until",
+    "Inspector"
+  ],
+  "rows": [
+    [
+      "16422/11/26",
+      "D29",
+      "SL",
+      "A",
+      "795",
+      "575",
+      "01.07.2036",
+      "BELOKRINKIN, Nikolai (RUS)"
+    ],
+    [
+      "16423/11/26",
+      "D29",
+      "PAR",
+      "A",
+      "635",
+      "575",
+      "01.07.2036",
+      "BELOKRINKIN, Nikolai (RUS)"
+    ],
+    [
+      "16481/12/26",
+      "D30",
+      "SG",
+      "M",
+      "1204",
+      "575",
+      "01.07.2031",
+      "BELOKRINKIN, Nikolai (RUS)"
+    ],
+    [
+      "16481/12/26",
+      "D30",
+      "SG",
+      "A",
+      "1173",
+      "575",
+      "01.07.2031",
+      "BELOKRINKIN, Nikolai (RUS)"
+    ],
+    [
+      "16482/12/26",
+      "D30",
+      "GS",
+      "A",
+      "925",
+      "575",
+      "01.07.2036",
+      "BELOKRINKIN, Nikolai (RUS)"
+    ],
+    [
+      "13436/12/19",
+      "E 9",
+      "GS",
+      "A",
+      "1015",
+      "615",
+      "01.07.2029",
+      "NAKAMURA, Michihiko (JPN)"
+    ],
+    [
+      "13437/12/19",
+      "E 9",
+      "SL",
+      "A",
+      "835",
+      "615",
+      "01.07.2029",
+      "NAKAMURA, Michihiko (JPN)"
+    ]
+  ],
+  "D9_alias": {
+    "title": "压雪丨梦中雪道D9即将闪亮登场，准备好一起高山逐梦！",
+    "url": "http://mp.weixin.qq.com/s?__biz=MjM5NzYyNDQ1Mg==&mid=2649558853&idx=1&sn=9162870f7747baff09356da785e40643#1",
+    "publishedAt": "2022-11-13T16:00:00Z",
+    "accessedAt": "2026-12-17T06:51:03.232770270Z",
+    "readStatus": "fulltext",
+    "truncated": false,
+    "excerpts": [
+      " **原E9（9号道）**",
+      "D9雪道作为北大湖的明星雪道，长2018米，落差570米，平均宽度达40米，平均坡度26.6%，以其兼具长度、宽度、难度的挑战性特质，吸引着众多高水平滑雪爱好者慕名而来。"
+    ]
+  },
+  "request_only": {
+    "title": "Nation Place Course Homologation Event Request Inspector ...",
+    "url": "https://www.zvazslovenskeholyzovania.sk/wp-content/uploads/2026-Portoroz-SLO-Meeting-Minutes.pdf#3",
+    "publishedAt": null,
+    "accessedAt": "2026-12-17T06:48:49.164881468Z",
+    "readStatus": "fulltext",
+    "truncated": false,
+    "excerpts": [
+      "| Nation | Place | Course | Homologation | Event | Request | Inspector | Type |  |",
+      "| 15 | CHN | Beidahu Ski Area | D25 |  | SL | 2025 | NAKAMURA Michihiko (JPN) | New |",
+      "| CHN | Beidahu Ski Area | D5 |  | SG | 2025 | NAKAMURA Michihiko (JPN) | New |  |",
+      "| CHN | Beidahu Ski Area | H10-H15 |  | DH | 2025 | NAKAMURA Michihiko (JPN) | New |  |",
+      "REQUEST FOR HOMOLOGATIONS/ after the meeting in Portoroz (SLO), May 5th, 2026 as of 04.06.2026"
+    ]
+  }
+}

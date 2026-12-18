@@ -1,0 +1,618 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>北大湖滑雪攻略 - 66ski</title>
+
+  <!-- 站点现有资源 -->
+  <link rel="icon" href="/img/common/six-fang.png" type="image/png">
+  <link rel="stylesheet" href="/assets/css/bootstrap.min.css">
+  <link rel="stylesheet" href="/assets/css/tailwind.css">
+  <link rel="stylesheet" href="/assets/css/viewer.css">
+
+  <!-- Font Awesome 图标 -->
+    <link rel="stylesheet" href="https://cdn.bootcdn.net/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <!-- Alpine.js -->
+  <script defer src="/assets/js/alpine.min.js"></script>
+
+  <style>
+    /* 限制正文图片在大屏宽度，避免 PC 端过宽 */
+    article img {
+      max-width: min(100%, 960px);
+      height: auto;
+      display: block;
+      margin-left: auto;
+      margin-right: auto;
+    }
+  </style>
+    
+    <script>
+        var _hmt = _hmt || [];
+        (function () {
+            var hm = document.createElement("script");
+            hm.src = "https://hm.baidu.com/hm.js?28aefd0b6266fb85cd4e431f8d8674aa";
+            var s = document.getElementsByTagName("script")[0];
+            s.parentNode.insertBefore(hm, s);
+        })();
+    </script>
+</head>
+<body class="bg-slate-50 text-slate-900">
+  <!-- 顶部导航 -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top">
+    <div class="container">
+      <a class="navbar-brand flex items-center gap-2" href="/index.html">
+        <img src="/img/common/six-fang.png" alt="66ski" width="30" height="30">
+        <span class="text-base font-semibold">66ski</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+              aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item">
+            <a class="nav-link" href="/index.html">首页</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="#">雪场攻略</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="/pages/opening/trail-opening.html">雪道数据</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <div x-data="{ tocOpen: false }" class="min-h-screen">
+    <!-- 顶部标题条（次级） -->
+    <header class="bg-slate-900/95 text-white backdrop-blur sticky top-[56px] z-30">
+      <div class="mx-auto max-w-6xl px-4 py-3 flex items-center justify-between">
+        
+        <div class="flex items-center gap-3">
+          <!-- 语言切换预留位 -->
+          <nav class="hidden sm:flex items-center gap-2 text-xs">
+            <a href="beidahuguide.html" class="font-semibold underline underline-offset-4">中文</a>
+            <span class="opacity-60">/</span>
+            <a href="bdhbk-en.html" class="opacity-70 hover:opacity-100">EN</a>
+          </nav>
+          <!-- 目录按钮（仅小屏） -->
+          <button
+            type="button"
+            class="inline-flex items-center gap-1 rounded-full bg-white/10 px-3 py-1 text-xs sm:hidden"
+            @click="tocOpen = true"
+          >
+            <span>目录</span>
+            <svg class="h-3 w-3" viewBox="0 0 16 16" fill="none">
+              <path d="M3 4h10M3 8h10M3 12h6" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- 主体：左侧目录 + 右侧正文 -->
+    <main class="mx-auto max-w-6xl px-3 sm:px-4 py-4 lg:py-8">
+      <div class="grid gap-6 lg:grid-cols-[240px,minmax(0,1fr)]">
+        <!-- 左侧目录（大屏显示） -->
+        <aside class="hidden lg:block lg:sticky lg:top-[120px] self-start">
+          <nav class="space-y-2 text-sm">
+            <p class="text-xs font-semibold uppercase tracking-wide text-slate-500">
+              目录
+            </p>
+            <ul class="mt-2 space-y-1">
+              <li><a href="#intro" class="block rounded px-2 py-1 hover:bg-slate-100">小编印象</a></li>
+              <li><a href="#beginner" class="block rounded px-2 py-1 hover:bg-slate-100">新手与进阶指引</a></li>
+              <li><a href="#lifts" class="block rounded px-2 py-1 hover:bg-slate-100">缆车与雪道</a></li>
+              <li><a href="#tickets" class="block rounded px-2 py-1 hover:bg-slate-100">雪票与雪具</a></li>
+              <li><a href="#stay" class="block rounded px-2 py-1 hover:bg-slate-100">住宿信息</a></li>
+              <li><a href="#food" class="block rounded px-2 py-1 hover:bg-slate-100">餐饮娱乐信息</a></li>
+              <li><a href="#traffic" class="block rounded px-2 py-1 hover:bg-slate-100">交通信息</a></li>
+            </ul>
+          </nav>
+        </aside>
+
+        <!-- 正文 -->
+        <article>
+          <!-- 封面 + 小编印象 / 雪场特色 -->
+          <section id="intro">
+            <img src="/img/trailmap/beidahu.jpg" alt="北大湖雪道图">
+
+            <h2 class="heading-2">小编印象</h2>
+            <p class="text-body">
+                  北大湖拥有两座山头，任何一座山体在东北华北都是处于领先地位的。这里拥有国内最密集雪道网，
+                  双山头三坡面，复杂雪道网络让每一次滑行都成为一次探险，多样的雪道类型让这里成为雪道大百科。
+                  这里是亚洲已开发雪道面积最大的滑雪场，面条雪供应长度全球领先，拥有 13 条缆车、超长初级道、
+                  山脚酒店群、大型滑雪服务中心与大型汤泉，一座滑雪度假区该有的元素，在这里都有极致呈现。
+                </p>
+
+            <h3 class="heading-3">雪场特色</h3>
+            <ul class="list-body">
+                  <li><strong>1）870m + 710m 双山头大落差：</strong>两座山峰在东北华北均属领先级别，更大的山地面积意味着更多雪道与探索空间。</li>
+                  <li><strong>2）高级道多：</strong>专业雪友群体扎实，高级道众多且造雪压雪品质优秀，既有挑战又有极佳滑行体验。</li>
+                  <li><strong>3）新手专属吊厢：</strong>E 索为 8 人封闭吊厢，仅对应星光大道初级道，是小白友好的新手专属索道。</li>
+                  <li><strong>4）5km+ 初级道：</strong>南楼山 H18、D13+D15 均可实现从山顶一口气滑到山脚，新手也能体验长距离高山滑行。</li>
+                  <li><strong>5）高山雾凇：</strong>两座山顶雾凇出现概率极高，是雪友流连忘返的打卡圣地。</li>
+                  <li><strong>6）南方雪友交通友好：</strong>依托长春机场，绝大部分城市可当天抵达并上雪。</li>
+                  <li><strong>7）连锁酒店 + 大型汤泉：</strong>Club Med、假日酒店、极乐汤温泉等配套，让度假体验更完整。</li>
+                </ul>
+                <p class="text-xs text-slate-500">
+                  <strong>延伸阅读：</strong>
+                  <a href="https://mp.weixin.qq.com/s?__biz=MzUyMDg4MTU2NQ==&mid=2247497076&idx=2&sn=07768688a227f4723722b193979f5610&scene=21#wechat_redirect"
+                     target="_blank" class="text-sky-600 hover:underline">
+                    《雪场画像 | 北大湖篇：双山头与顶级配套的10大特色总览》
+                  </a>
+                </p>
+
+            <h3 class="heading-3">山地概况</h3>
+            <p class="text-body">
+                    离开雪具大厅，左侧山头是以中级道为主的南楼山（H18 南楼大道、追风道、岗梁道等）；背对雪具大厅，
+                    右侧是以高级道为主的大顶子山方向（G 索），青云大道 D14、超长初级道 D13+D15 都在这座山体上。
+                    两山之间的山谷则是 E 索通往的星光大道区域，是北大湖最棒的初级道区。
+                  </p>
+                  <p class="text-xs text-slate-500">
+                    提示：抵达南楼山顶通常需 C/E → D → B 索；大顶子山乘 G 索上山后，可通过青云大道串联各条索道。
+                  </p>
+            <img src="beidahu/北大湖远景.JPG" alt="北大湖远景">
+
+            <h3 class="heading-3">雪道开放情况</h3>
+            <p class="text-body">
+              北大湖每季 11 月初首滑，元旦节点可以实现雪道全开、缆车全开。
+              3 月中旬开始，根据气温波动情况，陆续关闭雪道，直至 4 月初彻底停业。
+              最新雪道开放情况识别下方二维码跳转 66ski.com 查看。
+            </p>
+
+            <h3 class="heading-3">高清雪道图</h3>
+            <p class="text-body">
+              向 66ski AI 问答助手提问"北大湖雪道图"，稍事等待即可获得超高清原图。
+            </p>
+            <img src="beidahu/ai问答.jpg" alt="66ski AI 问答助手">
+          
+          </section>
+
+          <!-- 新手与进阶指引 -->
+          <section id="beginner">
+            <h2 class="heading-2">新手与进阶指引</h2>
+            <p class="text-body">
+                从第一天穿雪具，到敢上青云大道 D14、挑战 D9，这里按难度顺序给你一个循序渐进的路线图，
+                帮助你在有限的雪期里高效升级。
+              </p>
+
+            <h3 class="heading-3">雪道挑战顺序</h3>
+            <p>入门阶段：UU 索 &lt; H16 = 星光 = D3 &lt; D15 &lt; D13+D15</p>
+            <p>中级进阶：阳光 &lt; D18 &lt; D16 &lt; D14 &lt; H18 &lt; H10 &lt; H6 &lt; D25-27 &lt; H7 &lt; H5 &lt; D28</p>
+            <p>高手挑战：D9 &lt; 凌云 &lt; D12+D11 &lt; D12 &lt; D5</p>
+            <p class="text-xs text-slate-500">
+                  视频解析：
+                  <a href="http://mp.weixin.qq.com/s?__biz=MzUyMDg4MTU2NQ==&mid=2247492261&idx=1&sn=f24182a23b50e3237a59b65d71d9ee7a&chksm=f9e13657ce96bf41ad10789e0065a2e50c10453c7f57b178699ee27cf18782fd399cdaaaa83e&scene=21#wechat_redirect"
+                     target="_blank" class="text-sky-600 hover:underline">
+                    《北大湖雪道挑战顺序解析》
+                  </a>
+                </p>
+
+            <h3 class="heading-3">小白初抵</h3>
+                <p>
+                  北大湖官方酒店多为“住滑套餐”，房价通常已包含雪票、雪具、温泉等权益，办理入住后可直接持房卡去雪具大厅换装。
+                </p>
+                <p>
+                  第一步推荐先到雪具大厅右侧的魔毯区熟悉装备与刹车；同入口有一条 UU 索，雪道更长但缆车无减速装置，
+                  请严格按教练/工作人员指示乘降。
+                </p>
+                <p>
+                  魔毯和 UU 索熟练后，可进入 E 索（HH 索）与 C 索：
+                  E 索周边星光大道及 D3、D4 等都是新手友好雪道；
+                  C 索旁的阳光大道宽阔平缓、光照好，是新手和进阶练技术的“必修课”，C 索上站右转的 H16 也是新人友好初级道。
+                </p>
+            <p class="text-xs text-amber-700">
+                  温馨提示：H18 山顶初级道整体强度明显高于阳光大道，不推荐完全新手第一天就前往。
+                </p>
+
+            <h3 class="heading-3">滑雪教学</h3>
+              <p class="text-slate-700">
+                在有限的假期中，有教练的陪伴可以让你更快、更安全地学会滑雪，
+                也能帮你建立正确的姿态和动作习惯，尽早解锁山顶长距离滑行。
+              </p>
+                  <p class="text-xs text-slate-500">
+                    需要教练可联系微信：<span class="font-medium text-slate-800">bimble</span>
+                  </p>
+                  <p class="text-xs text-slate-500">
+                    价格以雪场当季官方公示为准，下图为示意参考：
+                  </p>
+            <img src="beidahu/北大湖教学25.jpeg" alt="北大湖滑雪教学价格示意">
+
+            <h3 class="heading-3">进阶智选</h3>
+              <p class="text-slate-700">
+                北大湖不同索道区域的日照和坡度差异明显，选择合适的时间段和坡面，可以获得更好的雪质和能见度。
+                一般午后 G/H/J 索区域会逐渐进入阴影，B 索区域日照更长，M/O 索区域坡度略大、人少雪好，更适合有一定基础的雪友。
+              </p>
+            <img src="beidahu/北大湖雪道真实坡度.jpg" alt="北大湖雪道真实坡度示意图">
+
+            <h3 class="heading-3">雪道视频+路口指引</h3>
+            <p class="text-slate-700">
+              更多雪道视频和路口指引信息，请访问 66ski 查看详细内容。
+            </p>
+          </section>
+
+          <!-- 缆车与雪道 -->
+          <section id="lifts">
+            <h2 class="heading-2">缆车与雪道</h2>
+              <p class="text-slate-700">
+                北大湖拥有 13 条索道，双山头三坡面，缆车分布复杂但逻辑清晰。熟悉几个关键索道与主干雪道，
+                就能在这座“大雪道百科全书”里自由穿梭。
+              </p>
+
+            <img src="beidahu/北大湖缆车全景.jpeg" alt="北大湖缆车全景">
+
+            <h3 class="heading-3">主干雪道参数</h3>
+              <p class="text-slate-700">
+                D14 青云大道、H18 南楼大道、D13+D15 初级串联道等，是构成北大湖滑行体验“骨架”的主干雪道。
+                你可以在 66ski 上查看更详细的坡度、长度、宽度与难度分布，并与其他雪场进行对比。
+              </p>
+
+            <h3 class="heading-3">缆车攻略</h3>
+            <p><strong>八人吊厢（外挂6单板8双板版）- 大G/D/E/K/J/M/O索道</strong></p>
+            <p><strong>冷门索道：B/H/K/J</strong></p>
+
+            <h3 class="heading-3">魔毯与UU索</h3>
+            <p class="text-body">
+                每一位来到北大湖的小白，第一站都是雪具大厅外右手边的魔毯区。觉得距离不够，可以继续挑战 UU 索
+                的 800m 入门道；请注意 UU 索为无减速吊椅，上下缆车务必听从教练与工作人员的指引。
+              </p>
+
+            <h3 class="heading-3">E索-HH索</h3>
+            <p class="text-body">
+                E 索位于 C 索后方，是北大湖新手专属缆车，星光大道及周边 D3、D4 等雪道坡度友好，
+                起步区略陡，下滑一段后即转为平缓，适合单板入门与双板新手长距离练习。
+              </p>
+              <p class="text-xs text-slate-500">
+                相关阅读：
+                <a href="http://mp.weixin.qq.com/s?__biz=MjM5NzYyNDQ1Mg==&mid=2649576806&idx=1&sn=f58b45d0608a458fba9984af19168e92&chksm=beceda8d89b9539b6d8830c30ef2c1678bbdde56b310da297a4ce38b78568580a0af257b3152&scene=21#wechat_redirect"
+                   target="_blank" class="text-sky-600 hover:underline">
+                  《新手专享的 E 索》
+                </a>
+              </p>
+
+            <h3 class="heading-3">C索</h3>
+            <p class="text-body">
+                进入雪滩最醒目的吊椅就是 C 索，索道旁即是宽阔的阳光大道——雪季开放时间最长、光照条件最好的雪道之一，
+              最宽处可达 120m。C 索上站右转可进入 H16 慕雪道，同样是新人友好初级道。
+              </p>
+              <p class="text-xs text-slate-500">
+                更多打卡点可参考：
+                <a href="https://mp.weixin.qq.com/s?__biz=MzUyMDg4MTU2NQ==&mid=2247496813&idx=2&sn=45a12f6ddf67cf13dc0ea95ca4f6e090&scene=21#wechat_redirect"
+                   target="_blank" class="text-sky-600 hover:underline">
+                  《北大湖 | 最全打卡点合集》
+                </a>
+              </p>
+
+            <h3 class="heading-3">G索</h3>
+            <p class="text-body">
+                G 索山顶沿山脊一路延伸的 D14 青云大道，是北大湖雪期最长、也被视作“滑雪及格线”的中级雪道，
+                全长约 3.2km，可串联大顶子山几乎所有索道。熟悉青云上的各个路口后，你基本不会在大顶子山迷路。
+              </p>
+            <p class="text-body">
+                D9 是高手间人气最高的高级道之一，六百多米落差大部分为陡坡；D12 坡度与 D9 类似但更窄，难度更上一档。
+              </p>
+
+            <h3 class="heading-3">H索、J索、K索</h3>
+            <p class="text-body">
+                    H 索下站连接假日酒店与北美时光酒店，J 索下站连接山湖居系列，是典型的酒店滑进滑出索道，
+                    上站位于青云大道中段，两侧雪道宽度可观、人少雪好，非常适合练技术。
+                  </p>
+            <p class="text-body">
+                    K 索则作为补充，可直通接近山顶的位置，方便更高海拔的滑行与回转。
+                    需要注意的是：H/J/K 索上站附近并无典型初级道，新手不要直接乘坐这几条索道上山。
+                  </p>
+            <img src="beidahu/北大湖K索.JPEG" alt="北大湖 K 索与青云大道">
+
+            <h3 class="heading-3">M索、O索</h3>
+            <p class="text-slate-700">
+                    M / O 索所在区域又被称为“西南岔”，坡度整体略大于青云大道，人流相对更少，
+                    D28 局部坡度甚至接近 D9，适合追求雪质与节奏的中高阶雪友。
+                  </p>
+            <p class="text-slate-700">
+                    两条索道上站都在 G 索附近，下站位于尚未大规模开发的山谷区域，山野气息浓厚，
+                    是喜欢安静环境和自然景色的雪友的“私藏地带”。
+                  </p>
+            <img src="beidahu/北大湖MO索.jpg" alt="北大湖 M/O 索区域">
+
+            <h3 class="heading-3">D索</h3>
+              <p class="text-slate-700">
+                D 索下站位于南楼山半山腰，可由 H16 或星光大道滑行抵达，上站海拔与 G 索接近。
+                D 索右侧是被誉为“北大湖最美雪道”的岗梁道（H6），坡度平缓、雾凇林环绕，适合悠闲巡航；
+                左侧则是 H10 与凌云大道，凌云上段比 D9 更陡，站在顶端会有“看不到雪道尽头”的感觉。
+              </p>
+
+            <h3 class="heading-3">B索</h3>
+              <p class="text-slate-700">
+                B 索起终点都在山巅，乘坐时有“飞在天际”的感觉，是观赏高山雾凇的绝佳位置。
+                B 索下方朝西的雪道日照充足，雪质优秀，是许多雪友心中的“阳光练活宝地”。
+              </p>
+              <p class="text-slate-700">
+                H18 南楼大道全长约 6.6km，最大落差约 870m，多数路段为初级坡，穿行于独特的坡面与景致之中。
+                对中阶滑雪者来说，是一次体力与技术的综合考验，也是很多热爱北大湖的雪友心中的“必滑一趟”。
+              </p>
+
+            <h3 class="heading-3">老炮黑话</h3>
+              <p class="text-xs text-slate-700">
+                勾索 → J 索；HH 索 / 哈哈索 → E 索；9 索 / 9 号道 → D9；青云 → D14；
+                1 索 → 阳光；2 索 → 凌云道；岗梁 → H6；N3 → B 索下部雪道；西南岔 → M/O 索区域；5 号道 → D5。
+              </p>
+          </section>
+
+          <!-- 雪票与雪具 -->
+          <section id="tickets">
+            <h2 class="heading-2">雪票、雪具信息</h2>
+
+            <h3 class="heading-3">雪票</h3>
+                <p>
+                  北大湖为全开放雪场，雪票主要用作缆车乘坐凭证，雪面自由活动与度假区打卡不单独收门票。
+                  观光游客可购买 G 索观光票上山欣赏雾凇；新手建议优先选择含 E 索 + UU 索 + 魔毯的初级产品。
+                </p>
+                <p>
+                  许多官方酒店提供“住滑套餐”，通常包含每天雪票、雪具与温泉权益，入住后无需再单独购票。
+                </p>
+            <p class="text-xs">
+                  深入了解雪票概念可参考：
+              <a href="http://mp.weixin.qq.com/s?__biz=MzUyMDg4MTU2NQ==&mid=2247492875&idx=2&sn=bdd0cd960138b8066103da9d0f66ad1b&chksm=f9e131f9ce96b8efcde8b16bb7125aba3d4f6ae8d98277081f3cc914b00dd60c95e468b986a5&scene=21#wechat_redirect" target="_blank">
+                    《高山雪场“雪票”的概念——写给冰箱宝宝和高山新人们》
+                  </a>
+                </p>
+            <img src="beidahu/北大湖雪票25.jpg" alt="北大湖雪票示意">
+
+            <h3 class="heading-3">雪具信息</h3>
+                <p>雪具租赁网点主要分布在：</p>
+            <ul>
+                  <li>滑雪服务中心一层</li>
+                  <li>北美时光酒店二层</li>
+                  <li>山湖居酒店 8 号楼转角</li>
+                </ul>
+                <p>
+                  官方酒店住滑套餐通常已包含雪具租赁；单独租赁雪具需支付押金（约 2000 元/套），家庭出行请提前确认信用卡额度。
+                </p>
+            <p class="text-xs">
+                  安全提示：头盔必须佩戴，请务必租赁或自带合适尺码的头盔。
+                </p>
+            <img src="beidahu/北大湖雪具.jpeg" alt="北大湖雪具租赁示意">
+          </section>
+
+          <!-- 住宿 -->
+          <section id="stay">
+            <h2 class="heading-2">住宿信息</h2>
+
+            <h3 class="heading-3">酒店区位</h3>
+                <p>
+                  J 索滑进滑出酒店：山湖居、乐湖居、雪湖居；H 索滑进滑出酒店：假日酒店、北美时光酒店。
+                  百万石酒店二层与雪具大厅相连，同样可以实现“出门即雪具大厅”的便捷体验。
+                </p>
+                <p>
+                  预订渠道可以通过“小程序：北大湖滑雪度假区官方商城”，也可对比各大 OTA 平台与短视频平台价格。
+                </p>
+            <img src="beidahu/北大湖基地区.jpg" alt="北大湖基地区位图">
+
+            <h3 class="heading-3">酒店缆车事宜</h3>
+                <p>
+                  J/H 索上站均位于 D14 青云大道中段，新手请不要直接坐这两条索道上山，
+                  上方雪道不适合完全新手。酒店新手建议先乘摆渡车前往核心区，在魔毯区与星光大道练习。
+                </p>
+                <p>
+                  从酒店返回核心区：下 J/H 索后略向右滑入 D14 青云谷地即可；
+                  从核心区回酒店：乘 G/K/M/O 任一索道至青云大道山脊，滑至 H 索上站附近，根据山脊两侧雪道回到不同酒店。
+                </p>
+            <img src="beidahu/北大湖MO索.jpg" alt="北大湖 M/O 索与酒店区关系示意">
+
+            <h3 class="heading-3">房卡与雪卡</h3>
+            <p>
+              酒店房卡与雪卡通常为"一卡通"，绑定个人信息，可作为缆车乘坐、早餐、雪具租赁与极乐汤使用凭证，
+                由于包含雪具权益，押金多为 2000 元/人。
+              </p>
+
+            <h3 class="heading-3">实用地图</h3>
+            <img src="beidahu/北大湖园区图.jpeg" alt="北大湖园区图">
+
+            <h3 class="heading-3">酒店摆渡车</h3>
+            <p>假日酒店、北美时光酒店：</p>
+            <img src="beidahu/北大湖假日25.jpeg" alt="北大湖假日酒店摆渡车">
+            <p>山湖居、乐湖居、雪湖居酒店：</p>
+            <img src="beidahu/北大湖山湖居25.jpeg" alt="北大湖山湖居酒店摆渡车">
+            <p>星空营酒店：</p>
+            <img src="beidahu/北大湖星空营25.jpeg" alt="北大湖星空营酒店摆渡车">
+            <p>
+              极乐汤温泉→各酒店：16:00-0:00 有摆渡车，每整点半点发车。
+              滑雪服务中心摆渡车站点：北美时光、假日酒店在滑雪服务中心一层人工售票口对面大门外；山湖居、星空营在小镇商街圣诞树附近。
+            </p>
+
+            <h3 class="heading-3">住在农家院</h3>
+                <p>
+                  北大湖北侧约 6km 范围内有两大片农家院聚集区，房间标准大致相当于快捷酒店，
+                  价格约 100–260 元/间夜，部分含早，非常适合东三省特惠票、大学生与季卡雪友长期入住。
+                </p>
+                <p>
+                  农家院通常提供免费接送服务（含日场与夜场），并兼营农家菜、铁锅炖、烧烤等晚餐。
+                </p>
+
+            <h3 class="heading-3">住在城区</h3>
+                <p>
+                  适合：抵达/离开日不滑雪、第二天早班机、在吉林四大雪场间转场，或想在市区吃喝玩乐的游客。
+                  市区可前往厦门街觅食，体验东北洗浴文化，或在松花江畔散步看不结冰江水。
+                </p>
+            <p class="text-xs">
+                  延伸阅读：
+              <a href="http://mp.weixin.qq.com/s?__biz=MzUyMDg4MTU2NQ==&mid=2247491768&idx=1&sn=03bf69dc929f5ddc04b8aeecbdbbb2f2&chksm=f9e1344ace96bd5ca4416a919f6db7fd79010ac47e1ae59cde0a799e2799f89fa54cbdeb44c9&scene=21#wechat_redirect" target="_blank">
+                    《滑雪之外，吉林市什么值得逛？》
+                  </a>
+                </p>
+          </section>
+
+          <!-- 餐饮与生活服务 -->
+          <section id="food">
+            <h2 class="heading-2">餐饮娱乐信息</h2>
+
+            <h3 class="heading-3">全山美食</h3>
+              <p>
+                奥体中心二楼集中大量品牌餐饮（覆盖 C/E/G 索一带），包括 KFC、阿嬷手作奶茶、霸王茶姬、太平洋咖啡、
+                米芝莲、清和传家饺子、%Arabica、COMMUNE 等；快餐选择丰富，价格大致 25–50 元/人。
+              </p>
+              <p>
+                午休时段可在奥体中心二楼休息，北美时光三层也有休息区但餐食选择相对较少。
+                山顶暂不提供正餐，G 索山顶有 %Arabica 咖啡。
+              </p>
+              <p>
+                想吃铁锅炖或东北菜，可联系附近农家院在晚餐时段接送。
+              </p>
+
+            <h3 class="heading-3">其他生活服务</h3>
+            <ul>
+                <li>快递：德邦与顺丰提供雪具快递服务，其它快递雪季可直接送到酒店。</li>
+                <li>医疗：雪滩区德邦快递屋内设有医疗点，仅提供基础医疗服务，最近正规药房在约 10km 外的北大湖镇。</li>
+                <li>运动康复：奥体中心三楼、极乐汤内部设有康复与理疗服务。</li>
+                <li>充电宝：美团与怪兽为主，分布在奥体中心各楼层。</li>
+                <li>厕所：G 索山顶与 H 索下站北美时光附近设有厕所，B/D 索区域无厕所，请提前规划。</li>
+              </ul>
+            <p class="text-xs">
+              吉林特产与伴手礼可参考：
+              <a href="http://mp.weixin.qq.com/s?__biz=MzUyMDg4MTU2NQ==&mid=2247493831&idx=2&sn=d4af5bb1511bb4a23f6688d49eb24254&chksm=f9e13c35ce96b5237acb0480c3e63a4d98ec44dc6e14cab3a398719cb3405ec1805b3f86867e&scene=21#wechat_redirect" target="_blank">
+                  《聊聊我心中的“吉林特产”与伴手礼》
+              </a>
+              </p>
+
+            <h3 class="heading-3">极乐汤 汤泉</h3>
+              <p>
+                多数住滑套餐包含极乐汤温泉使用权益，内有泡汤、汗蒸、桌游、观影、按摩与用餐等区域，
+                是结束滑雪后放松身心的好去处。极乐汤位于雪具大厅附近，通常下午 14:00 开始营业。
+              </p>
+              <p>
+                除百万石酒店外，其它酒店前往极乐汤需要乘坐摆渡车，夜场结束后前往泡汤时间通常也来得及。
+              </p>
+          </section>
+
+          <!-- 交通 -->
+          <section id="traffic">
+            <h2 class="heading-2">交通信息</h2>
+
+            <h3 class="heading-3">区位概览</h3>
+                <p>
+                  北大湖与长春龙嘉机场、长春市区、吉林市城区之间均有固定班车线路：
+                  机场 ↔ 北大湖每日约 7 对；长春市区 ↔ 北大湖每日 1 对；吉林市 ↔ 北大湖每日 1 对。
+                </p>
+                <p>
+                  长春龙嘉机场位于长春至吉林的高铁线上，你也可以先抵达任一城市后再换乘高铁与班车前往雪场。
+                </p>
+            <img src="beidahu/北大湖区位.jpg" alt="北大湖区位示意图">
+
+            <h3 class="heading-3">长春龙嘉机场 ↔ 北大湖</h3>
+              <p>
+                这是南方雪友最常用的进出方式。建议优先选择落地与离场时间都落在雪场大巴运营时段内的航班，
+                避免过晚抵达或过早离场导致衔接不便。
+              </p>
+            <p class="text-xs">
+                更多班次可关注“吉林省景区直通车”公众号。雪场也可预约包车，方便携带板包与大件行李。
+              </p>
+            <img src="beidahu/北大湖机场班车25.jpeg" alt="北大湖机场班车示意">
+
+            <h3 class="heading-3">吉林市 ↔ 北大湖</h3>
+                <p>
+                  适合高铁抵达吉林站或想在城区游玩的雪友，该线路每日仅 1 个往返班次，途经 60km 普通公路，
+                  也可与出租车司机提前议价包车。
+                </p>
+            <img src="beidahu/北大湖吉林市25.jpeg" alt="吉林市往返北大湖班车">
+
+            <h3 class="heading-3">长春市 ↔ 北大湖</h3>
+                <p>
+                  长春本地雪友主要依靠这条线路，车站分布在市区多个点位，每日 1 对班车，发车较早但基本能保证滑到面条雪。
+                </p>
+            <img src="beidahu/北大湖长春25.jpeg" alt="长春市往返北大湖班车">
+
+            <h3 class="heading-3">自驾与停车</h3>
+                <p>
+                  不论是跨市跨省自驾还是机场租车，自驾都能提供更灵活的滑雪与周边游安排。
+                  雪场室外停车位免费，雪具大厅地下停车场为收费车位，旺季优质车位较为紧张。
+                </p>
+            <img src="beidahu/北大湖停车场.jpg" alt="北大湖停车场示意">
+
+            <h3 class="heading-3">前往其他雪场</h3>
+                  <p>
+                    吉林省高铁环线已经建成，可以通过高铁快速串联松花湖、万峰、长白山万达等多家雪场，
+                    每个雪场与对应高铁站之间通常有专线大巴或出租车，车程约十几公里。
+                  </p>
+            <p class="text-xs">
+                    示例：松花湖 ↔ 吉林站、万峰 ↔ 通化西站、长白山万达 ↔ 长白山西站。
+                  </p>
+            <img src="beidahu/吉林高铁雪场.png" alt="吉林高铁雪场分布">
+            <img src="beidahu/吉林高铁图.jpg" alt="吉林高铁线路图">
+          </section>
+        </article>
+      </div>
+    </main>
+
+    <!-- 移动端目录抽屉 -->
+    <div
+      class="fixed inset-0 z-40 bg-black/40 backdrop-blur-sm sm:hidden"
+      x-show="tocOpen"
+      x-transition.opacity
+      @click.self="tocOpen = false"
+      style="display:none"
+    >
+      <div
+        class="absolute inset-x-0 bottom-0 max-h-[70vh] rounded-t-2xl bg-white p-4"
+        x-transition.origin.bottom
+      >
+        <div class="mb-3 flex items-center justify-between">
+          <p class="text-sm font-semibold text-slate-800">快速跳转</p>
+          <button
+            type="button"
+            class="rounded-full bg-slate-100 p-1"
+            @click="tocOpen = false"
+          >
+            ✕
+          </button>
+        </div>
+        <nav class="text-sm">
+          <ul class="space-y-1">
+            <li><a href="#intro" class="block rounded px-2 py-2 hover:bg-slate-100" @click="tocOpen = false">小编印象</a></li>
+            <li><a href="#beginner" class="block rounded px-2 py-2 hover:bg-slate-100" @click="tocOpen = false">新手与进阶指引</a></li>
+            <li><a href="#lifts" class="block rounded px-2 py-2 hover:bg-slate-100" @click="tocOpen = false">缆车与雪道</a></li>
+            <li><a href="#tickets" class="block rounded px-2 py-2 hover:bg-slate-100" @click="tocOpen = false">雪票与雪具</a></li>
+            <li><a href="#stay" class="block rounded px-2 py-2 hover:bg-slate-100" @click="tocOpen = false">住宿信息</a></li>
+            <li><a href="#food" class="block rounded px-2 py-2 hover:bg-slate-100" @click="tocOpen = false">餐饮娱乐信息</a></li>
+            <li><a href="#traffic" class="block rounded px-2 py-2 hover:bg-slate-100" @click="tocOpen = false">交通信息</a></li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+  </div>
+
+  <!-- 返回顶部按钮（复用原有 JS 行为） -->
+  <button type="button" class="btn btn-primary btn-floating btn-lg" id="backToTop" title="返回顶部">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <!-- 页脚 -->
+  <footer class="bg-dark text-white py-4 mt-8">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-6">
+          <p class="mb-0">微信订阅号：66ski | 小红书/B站：万泉河水66ski</p>
+        </div>
+        <div class="col-md-6 text-md-end">
+          <p class="mb-0">
+            <a href="http://beian.miit.gov.cn" class="text-white text-decoration-none">吉ICP备20003195号-2</a>
+            <span class="mx-2">|</span>
+            <a target="_blank" href="http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=22020202000257" class="text-white text-decoration-none">吉公网安备 220202000257号</a>
+          </p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JS 资源 -->
+  <script src="/assets/js/bootstrap.bundle.min.js"></script>
+  <script src="/assets/lib/photoswipe/photoswipe.umd.min.js"></script>
+  <script src="/assets/lib/photoswipe/photoswipe-lightbox.umd.min.js"></script>
+  <script src="/assets/js/viewer.min.js"></script>
+</body>
+</html>
+
+

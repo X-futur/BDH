@@ -1,0 +1,364 @@
+{
+  "map": "https://66ski.com/5/bdhbk3.html",
+  "scope": "2026–27 雪道导览图局部及公开原文选段；readStatus/truncated 按来源返回，不代表人工通读整页。",
+  "sources": [
+    {
+      "id": "f2-0",
+      "provider": "deepseek",
+      "operation": "fetch",
+      "query": null,
+      "title": "视频丨冰雪季开启！北大湖焕新开板 预售总额增长20%",
+      "author": null,
+      "url": "https://finance.sina.cn/2026-11-14/detail-iniysztc4012586.d.html?vt=4",
+      "publishedAt": null,
+      "readStatus": "fulltext",
+      "truncated": false,
+      "requestId": "5dc07e99-436a-4789-8f66-2f5d72ed68fb",
+      "warnings": [
+        "Provider page content may be incomplete. Target HTTP status and final redirect URL are not independently verified."
+      ],
+      "exitCode": 0,
+      "excerpts": [
+        "总台记者 金佑真：在我身后，雪友们正乘坐缆车，陆续上山。今天，这里开放了青云大道和星光大道两条雪道。今年，北大湖在11月7日启动试滑，11月13日正式开板。试滑期间，度假区日均接待雪友3500人次。截至目前，雪场的预售总额已突破1.6亿元，同比增长20%。今年更是吸引了大量境外游客前来体验，来自港澳地区以及东南亚国家的订单预订量增长明显，说明滑雪场的国际影响力越来越强。",
+        "此外，运力体系也迎来了升级。今年，北大湖在原有的13条索道基础上，新增A索、UU索两条现代化索道，整个雪场的每小时运力提升至3.5万人次，能大大缓解雪季高峰期的排队压力。这两条索道目前正在建设当中，预计在12月底开放运行。"
+      ]
+    },
+    {
+      "id": "f7-0",
+      "provider": "deepseek",
+      "operation": "fetch",
+      "query": null,
+      "title": "东三省半价，北大湖正式开板！",
+      "author": null,
+      "url": "https://m.thepaper.cn/newsdetail_forward_34488092",
+      "publishedAt": null,
+      "readStatus": "fulltext",
+      "truncated": false,
+      "requestId": "c4711202-0350-4602-9f83-afa1f4067707",
+      "warnings": [
+        "Provider page content may be incomplete. Target HTTP status and final redirect URL are not independently verified."
+      ],
+      "exitCode": 0,
+      "excerpts": [
+        "作为北大湖王牌中级道，D14青云大道全长3.2千米，搭乘G索直达起点。坡度起伏丰富，是进阶雪友畅快滑行的优选雪道，滑过青云，平步青云。",
+        "北大湖星光大道，2279米高山初级道，E索吊厢轻松上山，坡度平缓、山谷无风，让新手也能体验从山顶一路滑下的快乐。",
+        "新增A索、新UU索两条8人吊厢缆车，索道总数增至15条，全域运力达每小时3.65万人次，缆车规模超国内其他滑雪度假区两倍有余，大幅缓解高峰排队压力，上山畅行，滑行时光更从容。两条全新索道，将于12月份陆续投入使用！",
+        "直通吉林最高峰南楼山顶，直达高山核心区域，高阶雪友一键解锁山顶风光与顶级滑行路线。",
+        "专为初级雪友、小朋友量身打造，轿厢舒适平稳，新手入门滑雪体验感更好。"
+      ]
+    },
+    {
+      "id": "f3-0",
+      "provider": "deepseek",
+      "operation": "fetch",
+      "query": null,
+      "title": "北大湖滑雪度假区",
+      "author": null,
+      "url": "https://www.beidahu.com/",
+      "publishedAt": null,
+      "readStatus": "fulltext",
+      "truncated": false,
+      "requestId": "05c6614b-3c5c-4cd8-95e4-bba4609c86e4",
+      "warnings": [
+        "Provider page content may be incomplete. Target HTTP status and final redirect URL are not independently verified."
+      ],
+      "exitCode": 0,
+      "excerpts": [
+        "北大湖滑雪度假区位于吉林省吉林市，距市区53公里，是国家AAAA级景区、国家级滑雪旅游度假地，被誉为“滑雪胜地、粉雪天堂”。地处世界黄金滑雪带，拥有优质的雪道、深厚的积雪和长久的雪期。现有74条雪道，雪道总长度80公里，雪道总面积275公顷，拥有230万平方米的初中级雪道，能够满足各种级别的滑雪爱好者的需求。配有13条缆车、7条魔毯，总运力可达3.1万人次/小时，是亚洲规模较大"
+      ]
+    },
+    {
+      "id": "f4-0",
+      "provider": "deepseek",
+      "operation": "fetch",
+      "query": null,
+      "title": "北大湖-小编印象",
+      "author": null,
+      "url": "https://66ski.com/5/beidahuguide.html",
+      "publishedAt": null,
+      "readStatus": "fulltext",
+      "truncated": false,
+      "requestId": "5a6960d2-5d77-40a6-8d9a-4fdf82fe9d8b",
+      "warnings": [
+        "Provider page content may be incomplete. Target HTTP status and final redirect URL are not independently verified."
+      ],
+      "exitCode": 0,
+      "excerpts": [
+        "离开雪具大厅，请先前往右侧魔毯区进行滑雪学习。与魔毯区相同入口的，还有一条UU索。UU索雪道和魔毯区类似，但是更长。但UU索是一个没有上下站减速装置的缆车，请遵循教练指示上下缆车。雪场吊椅安全乘降攻略 | 新手必看：远离吊椅 \"惊魂瞬间\"",
+        "八人吊厢（外挂6单板8双板版）- 大G/D/E/K/J/M/O索道",
+        "每一位来到北大湖的小白，最先需要征服的就是魔毯区，在雪具大厅外侧右手边的区域。觉得魔毯不够长的，还可以尝试UU索（四人敞篷吊椅），可以获得800米的入门道滑行距离。",
+        "进入雪滩，最明显的吊椅就是C索。索道旁边的宽阔雪道就是阳光大道。雪道最宽处有120m，长1km，是北大湖雪季开放时间最长的雪道。这里光照条件更好，坡度也更适合练活。不管是高手还是新手，都喜欢在这里打磨技术。C索上站右转，是H16慕雪道，也是一条新人友好初级雪道。北大湖 | 最全打卡点合集 | 雪山影像点位集锦",
+        "G索山顶沿着山脊一路前行，就是D14青云大道，也是雪期最长的雪道之一。D14雪道长达3.2km，这里是北大湖的滑雪及格门槛，也是迈向高手的最后一步。3.2km的中级雪道完全可以考验一个人的各项滑雪技术，所以\"平步青云\"，在北大湖也代表了一个人的技术水平。D14也是串联起大顶子山所有缆车的雪道，熟悉每一个路口后，这座山你就不会再迷路了。",
+        "H索下站是假日酒店和北美时光酒店，J索下站是山湖居系列酒店。两个缆车都承担酒店滑进滑出的体验，上站位于青云大道中段。两个缆车对应山脊两侧，两侧雪道不长，但坡度适宜宽度可观，是一个人少雪道好的练活宝地。H索是吊椅，更适合双板。J索是吊厢，更适合单板。",
+        "视线回到南楼山，D索下站并不在雪滩，而是在半山腰。需要您从H16雪道或者星光大道滑行抵达。D索上站海拔与G索上站类似。D索上站右侧雪道，这里是北大湖最美雪道——岗梁道，岗梁雪道平缓，高山雾凇相伴，穿梭于稀疏丛林，周边也有很多可探索的地形。D索左手边的雪道，是H10和凌云大道。H10拥有几个大的闪电弯，盘踞在山坡之上，最终汇入D索正下方的山谷。山谷段雪质极佳，也是个练活的好地方。",
+        "D索左边的山顶，才是南楼山最高峰，需要乘坐B索才能抵达。B索是一个敞篷吊椅，起点终点都在山巅之上，会有种飞翔于天际的感觉。这里也是高山雾凇最绵密的地区。B索正下方的雪道朝西且海拔高，全日阳光直晒，是不少雪友钟情的阳光练活宝地，周边的树林中也诞生过多部TVC大片。B索山顶另一个著名的雪道就是H18南楼大道了，一条最大滑行距离6.6km，最大落差870米的雪道。多数段落的是初级道，",
+        "厕所：仅G索山顶有厕所，H索下站北美时光有厕所。奥体中心冷门厕所：一层VIP储物柜区、二层金达莱隔壁、三层VIP区刚进去左手边、三层COMMUNE隔壁、RIDE所在商场一楼厕所。南楼山方向B索D索区域无厕所。"
+      ]
+    },
+    {
+      "id": "f5-0",
+      "provider": "deepseek",
+      "operation": "fetch",
+      "query": null,
+      "title": "燃动新雪季！北大湖五大升级，乐享畅滑整个冬天！",
+      "author": null,
+      "url": "https://m.thepaper.cn/newsDetail_forward_20825617",
+      "publishedAt": null,
+      "readStatus": "fulltext",
+      "truncated": false,
+      "requestId": "1e106022-4c10-4c6d-a918-465b582d1b64",
+      "warnings": [
+        "Provider page content may be incomplete. Target HTTP status and final redirect URL are not independently verified."
+      ],
+      "exitCode": 0,
+      "excerpts": [
+        "新加2条8人厢式缆车E索+J索，最高运力达2.4万人次/小时，E索可单刷星光或体验天然野雪道等，J索距山湖居酒店仅122米，可实现Ski in & Ski out 滑进滑出。",
+        "2.很多小伙伴最喜欢H索，虽然是敞开式吊椅，不用排队啊！一个人安静的练活，H索也是个不错的选择。"
+      ]
+    },
+    {
+      "id": "f9-0",
+      "provider": "deepseek",
+      "operation": "fetch",
+      "query": null,
+      "title": "北起院设计制造的多条索道项目竣工",
+      "author": null,
+      "url": "https://www.sinomach.com.cn/xwzx/zgsdt/2024_qydt/202412/t20241224_502585.html",
+      "publishedAt": null,
+      "readStatus": "fulltext",
+      "truncated": false,
+      "requestId": "71651bb7-525c-4245-a09f-49a732b13bc6",
+      "warnings": [
+        "Provider page content may be incomplete. Target HTTP status and final redirect URL are not independently verified."
+      ],
+      "exitCode": 0,
+      "excerpts": [
+        "近日，国机集团北京起重运输机械设计研究院有限公司（以下简称“北起院”）设计制造的甘肃陇南官鹅沟索道、吉林北大湖滑雪场F索道、河北张家口崇礼雪如意滑雪场B索道通过国家索检中心验收。",
+        "吉林北大湖滑雪场F索水平长2066.7米，高差680.5米，沿线设立支架15座，共配有69个吊厢。索道最大运行速度为6米/秒，每小时单向运量为2400人。"
+      ]
+    },
+    {
+      "id": "f10-0",
+      "provider": "deepseek",
+      "operation": "fetch",
+      "query": null,
+      "title": "北大湖，人都去哪了？",
+      "author": null,
+      "url": "https://news.qq.com/rain/a/20241204A01OVN00",
+      "publishedAt": null,
+      "readStatus": "fulltext",
+      "truncated": false,
+      "requestId": "e5d5666f-b35a-48eb-88e5-8f2b8e4bef4e",
+      "warnings": [
+        "Provider page content may be incomplete. Target HTTP status and final redirect URL are not independently verified."
+      ],
+      "exitCode": 0,
+      "excerpts": [
+        "北大湖滑雪度假区大G索正式开通",
+        "大G索与G索双吊箱同时同向运营，国内首例。从雪滩区到大顶子山，700m落差，两条吊箱同时装载14人，每小时运量3600人。大G索还使用了国内最新的雪板外挂系统，最多搭载8块单板，满员也能舒适上山。"
+      ]
+    },
+    {
+      "id": "f11-0",
+      "provider": "deepseek",
+      "operation": "fetch",
+      "query": null,
+      "title": "新雪季 新升级｜10条新雪道 创造新体验",
+      "author": null,
+      "url": "https://www.163.com/dy/article/JEFLPSBT05509UST.html",
+      "publishedAt": null,
+      "readStatus": "fulltext",
+      "truncated": false,
+      "requestId": "bfac109c-0fa9-4dda-ae77-4e3207c24f4f",
+      "warnings": [
+        "Provider page content may be incomplete. Target HTTP status and final redirect URL are not independently verified."
+      ],
+      "exitCode": 0,
+      "excerpts": [
+        "除此之外，北大湖滑雪度假区还新增2条高速吊厢，雪友上山不排队！目前，大G索（F索）、O索施工已接近尾声，8人封闭式吊箱也将于本雪季开板期正式投用。13条索道的北大湖，实现“遥遥领先”！"
+      ]
+    },
+    {
+      "id": "f12-0",
+      "provider": "deepseek",
+      "operation": "fetch",
+      "query": null,
+      "title": "Beidahu 5",
+      "author": null,
+      "url": "https://www.skiresort.com/en/ski-resort/beidahu/ski-lifts/l113255/",
+      "publishedAt": null,
+      "readStatus": "fulltext",
+      "truncated": false,
+      "requestId": "93a14403-cab5-4e85-a2e6-8acc1f4817d2",
+      "warnings": [
+        "Provider page content may be incomplete. Target HTTP status and final redirect URL are not independently verified."
+      ],
+      "exitCode": 0,
+      "excerpts": [
+        "4pers. High speed chairlift (detachable)",
+        "BMHRI",
+        "Base station 707 m Top station 1215 m 508 m 1245 m",
+        "5 metres per second"
+      ]
+    },
+    {
+      "id": "s2-1",
+      "provider": "deepseek",
+      "operation": "internet-search",
+      "query": "北大湖滑雪度假区 索道 B索 5号索道 H索道 速度 每秒 吊椅 几人",
+      "title": "喜迎降雪，10条缆车全面提速｜运营时间今日起延长，不定时压雪保雪质｜ 2月15日（初六）雪道开放计划",
+      "author": null,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5NzYyNDQ1Mg==&mid=2649580755&idx=1&sn=a6c70ae029b39ce4fe2786e58d53432e#1",
+      "publishedAt": "2024-02-13T16:00:00Z",
+      "readStatus": "fulltext",
+      "truncated": false,
+      "requestId": null,
+      "warnings": [
+        "Provider page content may be incomplete. Target HTTP status and final redirect URL are not independently verified."
+      ],
+      "exitCode": 0,
+      "excerpts": [
+        "DEGKJM",
+        " **6条吊厢飚速运行 5m/s  ",
+        "BCH  ",
+        " **3条吊椅破风前进 4m/s**",
+        "UU索：8:30-16:00  "
+      ]
+    },
+    {
+      "id": "s10-4",
+      "provider": "deepseek",
+      "operation": "internet-search",
+      "query": "北大湖 \"大G\" 吊厢 八人 2025 新建 G索 运行 速度",
+      "title": "连降粉雪，8条缆车+岗梁开放，本周末共赴大雪滑大山之约 11月29日雪道开放计划",
+      "author": null,
+      "url": "http://mp.weixin.qq.com/s?__biz=MjM5NzYyNDQ1Mg==&mid=2649592870&idx=2&sn=2bbb343ed7d96b73ea3d80502e1ef68c#1",
+      "publishedAt": "2024-11-27T16:00:00Z",
+      "readStatus": "fulltext",
+      "truncated": false,
+      "requestId": null,
+      "warnings": [
+        "Provider page content may be incomplete. Target HTTP status and final redirect URL are not independently verified."
+      ],
+      "exitCode": 0,
+      "excerpts": [
+        "11月30日，北大湖第12条缆车即将开放  ",
+        "与G索平行设置，8人封闭吊厢，更快抵达山顶",
+        "畅滑青云大道、D9、D13闪电道等"
+      ]
+    },
+    {
+      "id": "s12-7",
+      "provider": "deepseek",
+      "operation": "internet-search",
+      "query": "\"北大湖\" \"脱挂\" 滑雪索道 888 1224 1245 设计速度 B索 沿线 北起院",
+      "title": "北起索道为人先 冰雪产业捷报传——北起院建成89条脱挂索道",
+      "author": null,
+      "url": "http://www.bmh1958.com/xwzx/gckb/202202/t20220221_329804.html#1",
+      "publishedAt": "2022-02-20T16:00:00Z",
+      "readStatus": "fulltext",
+      "truncated": false,
+      "requestId": null,
+      "warnings": [
+        "Provider page content may be incomplete. Target HTTP status and final redirect URL are not independently verified."
+      ],
+      "exitCode": 0,
+      "excerpts": [
+        "2021年11月26日，北起院在吉林北大湖滑雪场建成北大湖K索，最高运行速度为6米/秒，最大单向运量为2400人/小时。这是北起院在北大湖滑雪场建成的第4条脱挂脱挂索道。"
+      ]
+    },
+    {
+      "id": "s3-4",
+      "provider": "deepseek",
+      "operation": "internet-search",
+      "query": "Beidahu Beidahu ski resort lifts gondola chairlift capacity speed site:skiresort.info",
+      "title": "Beidahu G (Baujahr 2006)",
+      "author": null,
+      "url": "https://www.skiresort.ch/skigebiet/sky-mountain-beidahu/liftebahnen/l94418/#1",
+      "publishedAt": "2025-01-20T16:00:00Z",
+      "readStatus": "fulltext",
+      "truncated": false,
+      "requestId": null,
+      "warnings": [
+        "Provider page content may be incomplete. Target HTTP status and final redirect URL are not independently verified."
+      ],
+      "exitCode": 0,
+      "excerpts": [
+        "Die Gondelbahn hat eine Mittelstation.",
+        "6er Gondelbahn (Ein-Seil-Umlaufbahn)",
+        "2006",
+        "Talstation 533 m Bergstation 1211 m 678 m 2100 m",
+        "6 Meter pro Sekunde"
+      ]
+    },
+    {
+      "id": "s3-0",
+      "provider": "deepseek",
+      "operation": "internet-search",
+      "query": "Beidahu Beidahu ski resort lifts gondola chairlift capacity speed site:skiresort.info",
+      "title": "Ski lifts Beidahu",
+      "author": null,
+      "url": "https://www.skiresort.com/en/ski-resort/beidahu/ski-lifts/#1",
+      "publishedAt": null,
+      "readStatus": "fulltext",
+      "truncated": false,
+      "requestId": null,
+      "warnings": [
+        "Provider page content may be incomplete. Target HTTP status and final redirect URL are not independently verified."
+      ],
+      "exitCode": 0,
+      "excerpts": [
+        "8pers. Gondola lift (monocable circulating ropeway)",
+        "Length: 2185 m",
+        "8pers. Gondola lift (monocable circulating ropeway)",
+        "Length: 2235 m",
+        "8pers. Gondola lift (monocable circulating ropeway)",
+        "Length: 1949 m",
+        "8pers. Gondola lift (monocable circulating ropeway)",
+        "Length: 1573 m",
+        "8pers. Gondola lift (monocable circulating ropeway)",
+        "Length: 2008 m",
+        "8pers. Gondola lift (monocable circulating ropeway)",
+        "Length: 1432 m",
+        "6pers. Gondola lift (monocable circulating ropeway)",
+        "Length: 2100 m",
+        "6pers. High speed chairlift (detachable)",
+        "Length: 888 m",
+        "6pers. High speed chairlift (detachable)",
+        "Length: 1224 m",
+        "4pers. High speed chairlift (detachable)",
+        "Length: 1024 m",
+        "4pers. High speed chairlift (detachable)",
+        "Length: 1245 m",
+        "8pers. Gondola lift (monocable circulating ropeway)",
+        "Length: 2235 m",
+        "8pers. Gondola lift (monocable circulating ropeway)",
+        "Length: 2185 m",
+        "4pers. High speed chairlift (detachable)",
+        "Length: 1550 m",
+        "8pers. Gondola lift (monocable circulating ropeway)",
+        "Length: 2185 m",
+        "8pers. Gondola lift (monocable circulating ropeway)",
+        "Length: 2235 m",
+        "8pers. Gondola lift (monocable circulating ropeway)",
+        "Length: 1949 m",
+        "8pers. Gondola lift (monocable circulating ropeway)",
+        "Length: 1573 m",
+        "8pers. Gondola lift (monocable circulating ropeway)",
+        "Length: 2008 m",
+        "8pers. Gondola lift (monocable circulating ropeway)",
+        "Length: 1432 m",
+        "6pers. Gondola lift (monocable circulating ropeway)",
+        "Length: 2100 m",
+        "6pers. High speed chairlift (detachable)",
+        "Length: 888 m",
+        "6pers. High speed chairlift (detachable)",
+        "Length: 1224 m",
+        "4pers. High speed chairlift (detachable)",
+        "Length: 1024 m",
+        "4pers. High speed chairlift (detachable)",
+        "Length: 1245 m"
+      ]
+    }
+  ]
+}

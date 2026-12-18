@@ -1,0 +1,80 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>北大湖 · 山地漫游</title>
+<style>
+*{box-sizing:border-box}body{margin:0;overflow:hidden;color:#142d3a;background:#d8e3ee;font:14px system-ui,sans-serif;user-select:none}canvas{display:block;touch-action:none;cursor:grab}canvas:active{cursor:grabbing}header,nav,footer,#places{position:fixed;display:flex;align-items:center;background:#fffffff2;box-shadow:0 3px 22px #12324422;border-radius:7px;padding:5px}
+header{left:22px;top:22px;height:53px;padding:0 17px;gap:12px}b{font-size:19px}header svg{color:#007295}#title{border-left:1px solid #c8d2d9;padding-left:12px;font-weight:600}
+nav{right:22px;top:22px;gap:2px}button,select{font:inherit;color:inherit;cursor:pointer;border:0;border-radius:4px;background:none;height:43px;padding:0 13px;display:flex;align-items:center;justify-content:center;gap:7px;white-space:nowrap}button:hover,select:hover{background:#e6eff2}button.on{color:white;background:#006c78}
+svg{width:19px;height:19px;stroke-width:1.8}header svg{width:26px;height:26px}footer{bottom:26px;left:50%;transform:translateX(-50%);max-width:95%;gap:4px}#places{bottom:24px;left:22px}select{font-weight:600;max-width:196px}input{width:min(24vw,340px);accent-color:#007a85}#alt{min-width:78px;text-align:center;font-variant-numeric:tabular-nums}#wait{position:fixed;inset:0;display:grid;place-content:center;text-align:center;gap:10px;background:#eaf0f3}#stick{display:none;position:fixed;bottom:96px;left:24px;background:#0c2f4540;border:1px solid white;width:100px;height:100px;border-radius:50%;touch-action:none;place-items:center}#tip{width:40px;height:40px;border-radius:50%;background:white}#wait b{font-size:24px}
+[hidden]{display:none!important}
+@media(max-width:900px){header{top:12px;left:12px;height:44px;padding:0 12px}header b{font-size:17px}nav{top:66px;left:12px;right:auto;padding:3px}button{padding:0 9px;height:39px;gap:4px}#places{left:12px;bottom:78px;max-width:90%}footer{bottom:14px}#alt{min-width:66px}input{width:28vw}body[data-mode=walk] #stick{display:grid;bottom:150px}}
+@media(pointer:coarse){body[data-mode=walk] #stick{display:grid}}
+@media(max-width:380px){nav button{padding:0 7px;font-size:12px}}
+#instrument{position:fixed;left:22px;top:93px;width:264px;background:#102631ed;color:#fff;border-radius:7px;overflow:hidden;box-shadow:0 6px 24px #0b24381f}
+#instrument h3{font:600 13px system-ui;margin:0;color:#d8e9f1}
+#instrument section{padding:13px 15px 12px}
+#readout{display:flex;justify-content:space-between;align-items:center;height:42px;font-weight:600;font-size:22px;line-height:1;font-variant-numeric:tabular-nums}
+#readout small{color:#95e3d9;font-size:13px;font-weight:500}
+#landmark{line-height:21px;font-size:12px;color:#fff}
+#smallmap{width:100%;height:142px;background:#193944;cursor:default}
+#bar{display:flex;padding:5px;border-top:1px solid #f2faff23;gap:4px}
+#bar button{height:33px;font-size:13px;flex:1;padding:0 7px}
+#bar button:hover{background:#315765}
+#bar svg{width:16px;height:16px}
+#jump{background:#0e7378}
+#source{font-size:10px;position:fixed;right:17px;bottom:9px;color:white;text-shadow:0 1px 4px #000,0 0 3px #000}
+#places select{max-width:275px}
+@media(max-width:900px){#source{font-size:9px;top:6px;right:6px;bottom:auto;max-width:104px;text-align:right}#instrument{left:12px;top:120px;width:220px}#instrument section{padding:8px 12px}#readout{height:28px;font-size:18px}#smallmap{height:109px}#landmark{line-height:18px}#instrument h3{font-size:12px}}
+@media(max-height:665px){#smallmap{display:none}#instrument{top:65px;left:12px}nav{top:12px;left:auto;right:12px}#source{top:auto;bottom:2px}#places{bottom:12px}footer{left:auto;right:12px;transform:none}}
+@media(max-height:665px) and (max-width:620px){#instrument{top:120px}nav{top:66px;left:12px;right:auto}#places{bottom:73px}}
+#mapPanel{position:fixed;top:90px;left:22px;width:clamp(244px,22vw,350px);border-radius:7px;overflow:hidden;background:#122f38;box-shadow:0 3px 20px #021f3440;border:2px solid #ffffffed}
+#locator{display:block;width:100%;height:auto;aspect-ratio:1.51;cursor:zoom-in}
+.maptools{display:flex;align-items:center;justify-content:space-evenly;background:#f8fbfd}
+.maptools button{width:25%;height:35px;padding:0}
+.maptools button:disabled{opacity:.34;cursor:default}
+#mapPanel.large{width:min(850px,94vw,108vh);top:50%;left:50%;transform:translate(-50%,-50%);z-index:4;box-shadow:0 0 0 100vmax #061f3573}
+#mapPanel.large canvas{cursor:zoom-out;aspect-ratio:1.65}
+#instrument{top:90px;left:auto;right:22px}
+body[data-mode=carpet] #smallmap{display:none}
+#wait{z-index:8}
+@media(max-width:900px){
+ nav{left:10px;right:10px;top:64px;justify-content:space-around}
+ nav button{font-size:12px;padding:0 6px;gap:4px}
+ nav svg{width:16px}
+ #mapPanel{top:119px;left:10px;width:min(46vw,254px)}
+ #instrument{top:119px;right:10px;width:min(46vw,226px)}
+ #instrument section{padding:7px 9px}
+ #instrument h3,#landmark{font-size:11px;line-height:16px}
+ #bar button{padding:0 3px;font-size:11px}
+ #readout{font-size:15px}#readout small{font-size:10px}
+ #smallmap{height:86px}
+ body[data-mode=lift] #smallmap{display:none}
+ #places select{max-width:210px}
+ .maptools button{height:33px}
+ #source{top:auto;bottom:1px;right:8px;max-width:none;font-size:8px}
+ footer{bottom:19px}
+}
+@media(max-width:420px){nav button{flex-direction:column;gap:1px;min-width:37px;height:43px}#bar svg{display:none}header{max-width:calc(100% - 20px)}#title{font-size:12px}}
+@media(max-height:560px) and (min-width:621px){
+ nav{top:10px;left:auto;right:10px}header{top:10px;left:10px;height:44px}
+ #mapPanel{top:65px;width:min(33vw,49vh);left:10px}
+ #instrument{top:65px;right:10px;width:200px}
+ footer{bottom:14px;left:auto;right:12px;transform:none}
+ #places{bottom:14px;left:10px}#stick{left:auto;right:10px;bottom:76px}
+ #source{bottom:0;top:auto}
+}
+@media(max-width:740px) and (max-height:560px) and (min-width:621px){nav button{padding:0 4px}nav svg{display:none}footer input{width:94px}}
+</style><body>
+<header>ICON_MountainSnow<b>北大湖</b><span id="title">双峰全景</span></header>
+<nav><button id="air">ICON_Orbit全景</button><button id="walk">ICON_Footprints步行</button><button id="lift">ICON_CableCar乘索</button><button id="carpet">ICON_MoveUpRight魔毯</button><button id="ski">ICON_Route滑行</button><button id="full" title="切换全屏" aria-label="全屏">ICON_Fullscreen</button></nav>
+<div id="places" hidden><select id="route" aria-label="地点与路线"></select></div>
+<aside id="instrument" hidden><section><h3 id="category"></h3><div id="readout"></div><div id="landmark"></div></section><canvas id="smallmap" width="528" height="284"></canvas><div id="bar"><button id="jump"></button><button id="center" title="视角回正" aria-label="视角回正">ICON_ScanEye回正</button></div></aside><div id="source">模拟 · 非导航　© OpenStreetMap contributors</div>
+<footer hidden><button id="play" title="播放或暂停">ICON_Pause</button><input type="range" min="0" max="10000" value="0" aria-label="进度"><span id="alt"></span><button id="rate" title="切换倍速">1×</button><button id="again" title="重新出发">ICON_RotateCcw</button></footer>
+<div id="stick"><div id="tip"></div></div><template id="paused">ICON_Play</template><template id="playing">ICON_Pause</template>
+<section id="mapPanel" aria-label="北大湖全场定位">
+<canvas id="locator" aria-label="北大湖度假区地图" title="展开或收起地图"></canvas>
+<div class="maptools">
+<button id="fit" title="全场视野" aria-label="全场视野">ICON_Map</button><button id="out" title="缩小" aria-label="缩小">ICON_Minus</button><button id="in" title="放大跟随" aria-label="放大跟随">ICON_Plus</button>
+<button id="expand" title="展开地图" aria-label="展开或收起地图" aria-pressed="false">ICON_Expand</button>
+</div></section>
+<template id="expandIcon">ICON_Expand</template><template id="shrinkIcon">ICON_Shrink</template>
+<div id="wait"><b>北大湖</b><span>正在载入冬季山地</span></div>
